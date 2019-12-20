@@ -16,4 +16,4 @@ We welcome feedback, questions, and comments on this committee's activities via 
 - Erik Tollerud (@eteq)
 - Kelle Cruz (@kelle)
 - Moritz Gunther (@hamogu)
-- John Swinbank 
+- John Swinbank (@jdswinbank)
