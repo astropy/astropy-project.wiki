@@ -24,3 +24,4 @@ We welcome feedback, questions, and comments on this committee's activities via 
 - Kelle Cruz (@kelle)
 - Moritz Gunther (@hamogu)
 - John Swinbank (@jdswinbank)
+- Steve Crawford (Ombudsperson; @crawfordsm)
