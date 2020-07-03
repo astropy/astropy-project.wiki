@@ -1,5 +1,5 @@
 # Interim Finance Committee
-As of Dec 2019, an Interim Finance Committee was formed.
+In Dececember 2019, an Interim Finance Committee was formed.
 
 The [Running Notes](https://docs.google.com/document/d/193ERJ6wMNPaNjGSWbS94KHGnojpZ_zwXxWTi9L2etSo/edit?usp=sharing) of this committee are public and open for comment
 
@@ -11,6 +11,10 @@ The committee uses the public [#finance-committee](https://astropy.slack.com/arc
 2. Paying and overseeing folks in supporting roles (e.g. documentation copy-editors, contract lawyers in service of 1, etc).
 3. Oversee payment for services, licenses, and travel (e.g., Python in Astro, SciPy), and other miscellaneous expenses the Project already pays for.
 4. Develop a transparent process for reporting all of the above to the Coordination Committee and wider community, related record keeping, and planning the same for future possible financial committee efforts.
+
+## Policies
+The committee conducts its business according to a set of agreed [Policies](https://github.com/astropy/project/blob/master/finance/finance-ctte-policy.rst).
+Suggestions of changes to these policies are welcome; see the condact details below.
 
 ## Methods of communication
 We welcome feedback, questions, and comments on this committee's activities via any of these methods:
