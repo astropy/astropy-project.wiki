@@ -29,4 +29,7 @@ We welcome feedback, questions, and comments on this committee's activities via 
 - Kelle Cruz (@kelle)
 - Moritz Gunther (@hamogu)
 - John Swinbank (@jdswinbank)
+- Vacant position: mail coordinators@astropy.org to volunteer
+
+## Alumni
 - Steve Crawford (Ombudsperson; @crawfordsm)
