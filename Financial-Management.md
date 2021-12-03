@@ -1,5 +1,5 @@
-# Interim Finance Committee
-In Dececember 2019, an Interim Finance Committee was formed.
+# Finance Committee
+In December 2019, an Interim Finance Committee was formed.  It was made non-interim following the CoCo3 election in September 2021.
 
 The [Running Notes](https://docs.google.com/document/d/193ERJ6wMNPaNjGSWbS94KHGnojpZ_zwXxWTi9L2etSo/edit?usp=sharing) of this committee are public and open for comment
 
