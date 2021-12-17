@@ -21,11 +21,7 @@ We welcome feedback, questions, and comments on this committee's activities via 
 - Make an issue in [project repo](https://github.com/astropy/project/issues)
 
 ## Members
-- Erik Tollerud (@eteq)
-- Kelle Cruz (@kelle)
-- Moritz Gunther (@hamogu)
-- John Swinbank (@jdswinbank)
-- Vacant position: mail coordinators@astropy.org to volunteer
+See the [list on astropy.org](https://www.astropy.org/team.html#finance_committee_member)
 
 ## Alumni
 - Steve Crawford (Ombudsperson; @crawfordsm)
