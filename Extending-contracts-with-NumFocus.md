@@ -1,9 +1,11 @@
 Workday form: https://forms.monday.com/forms/1bb44c839787d25bd6ee4acd456db414?r=use1
+Your information:
 * **Contractor Name**
 * **Contractor Contact**
 * **Contact Email address**
 * **Full street address**
 
+Contract details:
 * **Contract Type:** Amendment
 * **Project:** Astropy 
 
