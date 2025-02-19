@@ -16,7 +16,7 @@ Workday form: https://forms.monday.com/forms/1bb44c839787d25bd6ee4acd456db414?r=
 * **Hourly Rate:** $0
 * **Contract Value:** $TOTAL AMOUNT (original + increase)
 * **Start Date:** original start date (approx.)
-* **End Date:** new start date
+* **End Date:** new end date
 
 * **Budget Category:** Development & Maintenance
 * **Description of work:** One sentence. Contractor will contribute to/provide/develop ____________ and related activities ...
