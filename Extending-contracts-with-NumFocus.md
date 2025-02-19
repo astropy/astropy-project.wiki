@@ -1,4 +1,5 @@
-Workday form: https://forms.monday.com/forms/1bb44c839787d25bd6ee4acd456db414?r=use1
+Please request a contract amendment via this form: [Workday form](https://forms.monday.com/forms/1bb44c839787d25bd6ee4acd456db414?r=use1) 
+
 Your information:
 * **Contractor Name**
 * **Contractor Contact**
