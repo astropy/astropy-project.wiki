@@ -22,7 +22,7 @@ Contract details:
 * **End Date:** new end date
 
 * **Budget Category:** Development & Maintenance
-* **Description of work:** One sentence. Contractor will contribute to/provide/develop ____________ and related activities ...
-* **Statement of Work:** Paste in approved project description.
+* **Description of work:** One sentence. Contractor will continue to contribute to/provide/develop ____________ and related activities.
+* **Statement of Work:** Paste in approved project description. (add link to project description)
 
 * **W9 (US workers) or W8 BEN (non-US workers)**
