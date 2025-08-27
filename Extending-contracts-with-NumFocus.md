@@ -26,3 +26,5 @@ Contract details:
 * **Statement of Work:** Copy and paste from approved project description. (add link to project description)
 
 * **W9 (US workers) or W8 BEN (non-US workers)**
+
+We'd appreciate it if you can please let us know if & when you have submitted this request
