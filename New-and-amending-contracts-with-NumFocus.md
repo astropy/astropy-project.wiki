@@ -1,4 +1,4 @@
-Please request a contract amendment via this form: [Workday form](https://forms.monday.com/forms/1bb44c839787d25bd6ee4acd456db414?r=use1) 
+Please request a new contract or amendment via this form: <a href="https://forms.monday.com/forms/1bb44c839787d25bd6ee4acd456db414?r=use1" target="_blank">Workday form</a>.
 
 Your information:
 * **Contractor Name**
@@ -7,14 +7,14 @@ Your information:
 * **Full street address**
 
 Contract details:
-* **Contract Type:** Amendment
+* **Contract Type:** ICA/Amendment/Subcontract
 * **Project:** Astropy 
 
 * **Project PI Contact:** Finance Commmitee POC
 * **Project PI Email**
 
 * **Grant Type:** NASA
-* **Grant Reference:** ROSES20 (20-OSTFL20-0057) or ROSES24 (24-OSTF24-0063)
+* **Grant Reference:** ROSES24 (24-OSTF24-0063)
 
 * **Hourly Rate:** $0
 * **Contract Value:** $TOTAL AMOUNT (original + increase)
