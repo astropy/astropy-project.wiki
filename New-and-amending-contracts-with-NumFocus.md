@@ -27,4 +27,4 @@ Contract details:
 
 * **W9 (US workers) or W8 BEN (non-US workers)**
 
-We'd appreciate it if you can please let us know if & when you have submitted this request
+Please leave a comment below when you have submitted this form.
